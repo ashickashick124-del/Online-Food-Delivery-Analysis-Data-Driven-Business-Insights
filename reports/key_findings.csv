@@ -1,0 +1,12 @@
+,value
+orders,100000
+cancel_rate_%,8.08
+avg_order_value,474.59
+avg_delivery_min,35.5
+dist_vs_time_corr,0.786
+delivery_time_vs_rating_corr,0.001
+weekend_vs_weekday_orders_per_day,"{'Weekday': 274.5, 'Weekend': 272.6}"
+top_city_revenue,Chennai
+top_cuisine_revenue,Desserts
+top_cancel_reason,Long Waiting Time
+discount_vs_margin_corr,-0.001
